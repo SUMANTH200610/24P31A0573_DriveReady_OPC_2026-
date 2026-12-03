@@ -1,0 +1,11 @@
+question,must_include
+Is Python Programming available?,Python Programming|available
+How many days can I borrow a book?,14
+What is the fine for late return?,10
+How many books can I borrow at a time?,3
+What are the library timings?,9 AM|8 PM
+Is the library open on Sunday?,closed
+Is Artificial Intelligence available?,0|not available
+Can I renew a book?,renew
+What if I lose a book?,price
+Do you have books on cooking?,not|catalogue
